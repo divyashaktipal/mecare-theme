@@ -1,0 +1,42 @@
+[16:53:57.965] [INFO] storybook v10.4.1
+[16:53:59.565] [ERROR] [38;2;241;97;97mSB_CORE-SERVER_0007 (MainFileEvaluationError): Storybook couldn't evaluate your [33m.storybook\main.js[39m file.
+
+Original error:
+[37m\.storybook\main.js:17
+export default config;
+^^^^^^
+
+SyntaxError: Unexpected token 'export'
+    at wrapSafe (node:internal/modules/cjs/loader:1743:18)
+    at Module._compile (node:internal/modules/cjs/loader:1786:20)
+    at Object..js (node:internal/modules/cjs/loader:1943:10)
+    at Module.load (node:internal/modules/cjs/loader:1533:32)
+    at Module._load (node:internal/modules/cjs/loader:1335:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at loadCJSModuleWithModuleLoad (node:internal/modules/esm/translators:328:3)
+    at ModuleWrap.<anonymous> (node:internal/modules/esm/translators:233:7)
+    at ModuleJob.run (node:internal/modules/esm/module_job:430:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:661:26)[39m[39m
+    at loadMainConfig (file:///C:/Users/divya/OneDrive/Desktop/MeCare-theme/node_modules/storybook/dist/_node-chunks/chunk-PNYLLFX3.js:10157:11)
+    at async buildDevStandalone (file:///C:/Users/divya/OneDrive/Desktop/MeCare-theme/node_modules/storybook/dist/core-server/index.js:19398:16)
+    at async withTelemetry (file:///C:/Users/divya/OneDrive/Desktop/MeCare-theme/node_modules/storybook/dist/_node-chunks/chunk-CUZMMOHY.js:655:12)
+    at async dev (file:///C:/Users/divya/OneDrive/Desktop/MeCare-theme/node_modules/storybook/dist/bin/core.js:2736:3)
+    at async _Command.<anonymous> (file:///C:/Users/divya/OneDrive/Desktop/MeCare-theme/node_modules/storybook/dist/bin/core.js:2806:92)
+[16:53:59.571] [WARN] Broken build, fix the error above.
+You may need to refresh the browser.
+[16:53:59.575] [WARN]   Failed to load preset: "C:/Users/divya/OneDrive/Desktop/MeCare-theme/.storybook/main.js"
+[16:53:59.576] [ERROR] .\.storybook\main.js:17
+export default config;
+^^^^^^
+
+[38;2;241;97;97mSyntaxError: Unexpected token 'export'[39m
+    at wrapSafe (node:internal/modules/cjs/loader:1743:18)
+    at Module._compile (node:internal/modules/cjs/loader:1786:20)
+    at Object..js (node:internal/modules/cjs/loader:1943:10)
+    at Module.load (node:internal/modules/cjs/loader:1533:32)
+    at Module._load (node:internal/modules/cjs/loader:1335:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at loadCJSModuleWithModuleLoad (node:internal/modules/esm/translators:328:3)
+    at ModuleWrap.<anonymous> (node:internal/modules/esm/translators:233:7)
+    at ModuleJob.run (node:internal/modules/esm/module_job:430:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:661:26)
